@@ -1,0 +1,10 @@
+{
+  "whitelist": [
+    "90005463DFE3AD38&0",
+    "346D:5678:6831031014777675430&0"
+  ],
+  "blacklist": [],
+  "readonly": [],
+  "default_action": "block",
+  "created": "2026-09-12T21:09:05.767930"
+}
